@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">شمس الأفق</string>
+    <string name="wallpaper_description">خلفية حية فائقة في الفضاء لشمس تتبع حركتك مع معرّف تلقائي لحالة الشاشة</string>
+    <string name="app_tagline">خلفية فضائية حية</string>
+
+    <string name="phase_aod">دائم</string>
+    <string name="phase_lock">القفل</string>
+    <string name="phase_home">الرئيسية</string>
+
+    <string name="action_set_wallpaper">تعيين كخلفية متحركة</string>
+    <string name="action_wallpaper_active">مفعّلة كخلفية الآن</string>
+    <string name="action_update_wallpaper">تحديث وإعادة التعيين</string>
+    <string name="action_play_sequence">تشغيل تسلسل الانتقال</string>
+    <string name="action_stop_sequence">إيقاف التسلسل</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_toggle_clock">إظهار أو إخفاء الساعة</string>
+    <string name="action_close">إغلاق</string>
+
+    <string name="status_active_hint">تتبع الآن حركتك على الشاشة</string>
+    <string name="hint_drag_or_tilt">حرّك الهاتف أو المس الشاشة لتتبعك الشمس</string>
+    <string name="hint_unlock_swipe">اسحب للأعلى لفتح القفل</string>
+    <string name="hint_live_wallpaper_unavailable">مُنتقي الخلفيات المتحركة غير مدعوم على هذا الجهاز</string>
+    <string name="hint_sequence_aod">شاشة التوقف الدائمة — شمس صغيرة في وسط الفضاء</string>
+    <string name="hint_sequence_lock">شاشة القفل — نصف الشمس على الحافة اليمنى</string>
+    <string name="hint_sequence_home">الرئيسية — تصغر للوسط ثم تكبر لتملأ النصف السفلي</string>
+
+    <string name="detector_badge_aod">المعرّف: وضع Always On Display</string>
+    <string name="detector_badge_lock">المعرّف: شاشة القفل</string>
+    <string name="detector_badge_home">المعرّف: الواجهة الرئيسية</string>
+    <string name="detector_msg_lock_required">يجب أن تكون في شاشة القفل — نصف الشمس ظاهر على اليمين</string>
+    <string name="detector_msg_aod">تم تفعيل خلفية الشاشة الدائمة (شمس صغيرة)</string>
+    <string name="detector_msg_home">جارٍ الانتقال إلى الواجهة الرئيسية وتمدد الشمس</string>
+
+    <string name="settings_title">تخصيص شمس الأفق</string>
+    <string name="settings_palette_label">لون التوهج الشمسي</string>
+    <string name="palette_golden_dusk">الذهب الشمسي</string>
+    <string name="palette_solar_rose">الشفق القرمزي</string>
+    <string name="palette_amber_eclipse">كسوف العنبر</string>
+
+    <string name="settings_motion_follow">تتبّع حركة الهاتف</string>
+    <string name="settings_motion_follow_desc">تتحرك الشمس والنجوم مع ميلان الجهاز</string>
+    <string name="settings_touch_follow">تتبّع اللمس والسحب</string>
+    <string name="settings_touch_follow_desc">تتبعك الشمس عند لمس الشاشة أو التمرير</string>
+    <string name="settings_shooting_stars">شهب الفضاء</string>
+    <string name="settings_shooting_stars_desc">ومضات شهب عابرة في الفضاء العميق</string>
+
+    <string name="settings_sensitivity">حساسية التتبّع</string>
+    <string name="settings_sun_size">حجم الشمس</string>
+    <string name="settings_anim_speed">سرعة الحركة</string>
+    <string name="settings_reset_defaults">استعادة الإعدادات الافتراضية</string>
+
+    <string name="cd_sun_icon">شعار شمس الأفق</string>
+    <string name="cd_wallpaper_canvas">معاينة حية لخلفية الشمس المتحركة في الفضاء</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "شمس الأفق",
+  "description": "خلفية حية فائقة في الفضاء العميق مع معرّف تلقائي لحالة الشاشة: شمس صغيرة في Always On Display، ونصف الشمس على الحافة اليمنى في شاشة القفل، ثم تصغر للوسط وتكبر لتملأ النصف السفلي في الرئيسية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
